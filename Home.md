@@ -1,5 +1,3 @@
-## **THIS PAGE IS WORK IN PROGRESS**
-
 # VMware Docker Volume Driver for vSphere
 
 We are enabling containerized app running on a VM under ESX to have native access to VMware-provided storage.
@@ -9,9 +7,9 @@ Storage allocated and assigned to individual containers or container scheduling 
 ## FAQ
 
 * **Where do I get the binaries ? What about the source ?**
- * Please look at [GitHub Releases](https://github.com/vmware/docker-volume-vsphere/releases) for binaries. For source, use **<TBD:TP>** tag in github.
+ * Please look at [GitHub Releases](https://github.com/vmware/docker-volume-vsphere/releases) for binaries. For source, use [0.1.0.tp](https://github.com/vmware/docker-volume-vsphere/releases/tag/0.1.0.tp) tag in github.
 * **How to install and use the driver?**
- * Please see README.md in the TP branch, e.g. https://github.com/vmware/docker-volume-vsphere/blob/0.1.0.pre-tp.2/README.md. The same file has known issues for the release.
+ * Please see README.md in the TP branch, e.g. https://github.com/vmware/docker-volume-vsphere/blob/0.1.0.tp/README.md. The same file has known issues for the release.
 
 
 ## Contact us
