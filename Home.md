@@ -1,16 +1,18 @@
-# Welcome to the docker-vmdk-plugin wiki!
-
 ## **THIS PAGE IS WORK IN PROGRESS**
+
+# VMware Docker Volume Driver for vSphere
 
 We are enabling containerized app running on a VM under ESX to have native access to VMware-provided storage.
 
-In Docker speak we will create open source "VMware Docker Volume Driver for vSphere" /
-
 Storage allocated and assigned to individual containers or container scheduling systems is allocated from the same pool(s) as VM storage using native to Docker management surface (API/CmdLine). Yes. we are scoping to Docker (and docker placement apps like Kubernetes) only - no Rocket and other fun at this phase.
 
-## TBD: info on the releases, how to clone correct tag
-...
-## TBD FAQ / Known issues
+## FAQ
+
+* **Where do I get the binaries ? What about the source ?**
+ * Please look at [GitHub Releases](https://github.com/vmware/docker-volume-vsphere/releases) for binaries. For source, use **<TBD:TP>** tag in github.
+* **How to install and use the driver?**
+ * Please see README.md in the TP branch, e.g. https://github.com/vmware/docker-volume-vsphere/blob/0.1.0.pre-tp.2/README.md. The same file has known issues for the release.
+
 
 ## Contact us
 
