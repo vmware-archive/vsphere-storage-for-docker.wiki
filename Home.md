@@ -1,6 +1,6 @@
-Welcome to the docker-vmdk-plugin wiki!
+# Welcome to the docker-vmdk-plugin wiki!
 
-**THIS PAGE IS WORK IN PROGRESS**
+## **THIS PAGE IS WORK IN PROGRESS**
 
 We are enabling containerized app running on a VM under ESX to have native access to VMware-provided storage.
 
@@ -20,5 +20,3 @@ Please let us know what you think! Contact us at
 * [Slack] (https://vmware.slack.com/archives/docker-volume-vsphere)
 * [Telegram] (https://telegram.me/cnastorage)
 * [Issues] (https://github.com/vmware/docker-volume-vsphere/issues)
-
-<README INFO 
