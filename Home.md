@@ -11,6 +11,7 @@ Storage allocated and assigned to individual containers or container scheduling 
 * **How to install and use the driver?**
  * Please see README.md in the TP branch, e.g. https://github.com/vmware/docker-volume-vsphere/blob/0.1.0.tp/README.md. The same file has known issues for the release.
 * **How do I run the setup on my laptop?**
+Follow the [guide](https://github.com/vmware/docker-volume-vsphere/wiki/Using-laptop-for-running-the-entire-stack)
 
 
 
