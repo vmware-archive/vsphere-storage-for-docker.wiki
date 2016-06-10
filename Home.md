@@ -23,7 +23,7 @@ The docker volume plugin for vSphere uses VMCI and vSock to communicate with the
 104 is a standard linux error ```#define ECONNRESET      104     /* Connection reset by peer */```. It occurs if the Docker volume plugin cannot communicate to the ESX back end. This can happen if:
    * VMCI and/or vSock kernel modules are not loaded or the kernel does not support VMCI and vSock. Please read "What is VMCI and vSock and why is it needed?" above.
    * ESX service is not running. ```/etc/init.d/vmdk-opsd status```. Check [ESX Logs](https://github.com/vmware/docker-volume-vsphere#logging)
-   * ESX service and the plugin are not communicating on the same port. ```ps -c | grep vmdk #On ESX``` and " ps aux| grep docker-volume-vsphere # On VM``` check the port param passed in and make sure they are the same
+   * ESX service and the plugin are not communicating on the same port. ```ps -c | grep vmdk #On ESX``` and ```ps aux| grep docker-volume-vsphere # On VM``` check the port param passed in and make sure they are the same
 * **I see ```address family not supported by protocol (errno=97)``` in the [plugin logs](https://github.com/vmware/docker-volume-vsphere#logging), what is the cause?**
 97 is a standard linux error ```#define EAFNOSUPPORT    97      /* Address family not supported by protocol */```. It occurs if the linux kernel does not know about the AF family used for VMCI communication. Please read "What is VMCI and vSock and why is it needed?" above.
 
