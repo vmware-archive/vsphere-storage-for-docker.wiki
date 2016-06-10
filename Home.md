@@ -12,14 +12,22 @@ Storage allocated and assigned to individual containers or container scheduling 
  * Please see README.md in the TP branch, e.g. https://github.com/vmware/docker-volume-vsphere/blob/0.1.0.tp/README.md. The same file has known issues for the release.
 * **How do I run the setup on my laptop?**
    * Follow the [guide](https://github.com/vmware/docker-volume-vsphere/wiki/Using-laptop-for-running-the-entire-stack)
-
-
+* **What is VMCI and vSock and why is it needed?**
+The docker volume plugin for vSphere uses VMCI and vSock to communicate with the hypervisor to implement the volume operations. It comes installed on Photon OS and on Ubuntu follow [VMware tools installation](http://pubs.vmware.com/vsphere-60/index.jsp#com.vmware.vsphere.vm_admin.doc/GUID-08BB9465-D40A-4E16-9E15-8C016CC8166F.html#GUID-08BB9465-D40A-4E16-9E15-8C016CC8166F) or use open vmtools ```apt-get install open-vm-tools```. Additional reading for differences between VMware tools and open vm tools: [Open-VM-Tools (OVT): The Future Of VMware Tools For Linux](http://blogs.vmware.com/vsphere/2015/09/open-vm-tools-ovt-the-future-of-vmware-tools-for-linux.html) and [VMware Tools vs Open VM Tools](http://superuser.com/questions/270112/open-vm-tools-vs-vmware-tools)
+* **I see ```connection reset by peer (errno=104)``` in the [plugin logs](https://github.com/vmware/docker-volume-vsphere#logging), what is the cause?**
+104 is a standard linux error ```#define ECONNRESET      104     /* Connection reset by peer */```. It occurs if the Docker volume plugin cannot communicate to the ESX back end. This can happen if:
+   * VMCI and/or vSock kernel modules are not loaded or the kernel does not support VMCI and vSock. Please read "What is VMCI and vSock and why is it needed?" above.
+   * ESX service is not running. ```/etc/init.d/vmdk-opsd status```. Check [ESX Logs](https://github.com/vmware/docker-volume-vsphere#logging)
+   * ESX service and the plugin are not communicating on the same port. ```ps -c | grep vmdk #On ESX``` and " ps aux| grep docker-volume-vsphere # On VM``` check the port param passed in and make sure they are the same
+* **I see ```address family not supported by protocol (errno=97)``` in the [plugin logs](https://github.com/vmware/docker-volume-vsphere#logging), what is the cause?**
+97 is a standard linux error ```#define EAFNOSUPPORT    97      /* Address family not supported by protocol */```. It occurs if the linux kernel does not know about the AF family used for VMCI communication. Please read "What is VMCI and vSock and why is it needed?" above.
 
 ## Contact us
 
-Please let us know what you think! Contact us at
-
+### Public
 * [cna-storage@vmware.com](cna-storage <cna-storage@vmware.com>)
-* [Slack] (https://vmware.slack.com/archives/docker-volume-vsphere)
 * [Telegram] (https://telegram.me/cnastorage)
 * [Issues] (https://github.com/vmware/docker-volume-vsphere/issues)
+
+### Internal
+* [VMware Internal Slack] (https://vmware.slack.com/archives/docker-volume-vsphere) 
