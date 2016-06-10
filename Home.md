@@ -9,7 +9,7 @@ Storage allocated and assigned to individual containers or container scheduling 
 * **Where do I get the binaries ? What about the source ?**
  * Please look at [GitHub Releases](https://github.com/vmware/docker-volume-vsphere/releases) for binaries. Github releases allow downloading of source for a release in addition to git clone.
 * **How to install and use the driver?**
- * Please see README.md in the TP branch, e.g. https://github.com/vmware/docker-volume-vsphere/blob/0.1.0.tp/README.md. The same file has known issues for the release.
+ * Please see README.md in the for the release by clicking on the tag for the release. Example: https://github.com/vmware/docker-volume-vsphere/tree/0.1.0.tp.2
 * **How do I run the setup on my laptop?**
    * Follow the [guide](https://github.com/vmware/docker-volume-vsphere/wiki/Using-laptop-for-running-the-entire-stack)
 
