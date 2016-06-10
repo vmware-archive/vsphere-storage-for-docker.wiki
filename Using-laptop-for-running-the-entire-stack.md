@@ -85,7 +85,7 @@ Set the password when prompted to set the password, this will be used to login t
 
 [[images/photon-web.png]]
 
-* Login to the ESX UI and create a new VM.
+* Login to the ESX UI and create a new VM. Chrome seems to work better than Safari.
 
 [[images/login.png]]
  
