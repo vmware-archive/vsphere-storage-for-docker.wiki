@@ -13,7 +13,7 @@ Storage allocated and assigned to individual containers or container scheduling 
 * **How do I run the setup on my laptop?**
    * Follow the [guide](https://github.com/vmware/docker-volume-vsphere/wiki/Using-laptop-for-running-the-entire-stack)
 
-### Trouble shooting
+### Troubleshooting
 
 #### Docker Plugin to ESX Backend Communication.
 
