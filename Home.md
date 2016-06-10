@@ -12,6 +12,11 @@ Storage allocated and assigned to individual containers or container scheduling 
  * Please see README.md in the TP branch, e.g. https://github.com/vmware/docker-volume-vsphere/blob/0.1.0.tp/README.md. The same file has known issues for the release.
 * **How do I run the setup on my laptop?**
    * Follow the [guide](https://github.com/vmware/docker-volume-vsphere/wiki/Using-laptop-for-running-the-entire-stack)
+
+### Trouble shooting
+
+#### Docker Plugin to ESX Backend Communication.
+
 * **What is VMCI and vSock and why is it needed?**
 The docker volume plugin for vSphere uses VMCI and vSock to communicate with the hypervisor to implement the volume operations. It comes installed on Photon OS and on Ubuntu follow [VMware tools installation](http://pubs.vmware.com/vsphere-60/index.jsp#com.vmware.vsphere.vm_admin.doc/GUID-08BB9465-D40A-4E16-9E15-8C016CC8166F.html#GUID-08BB9465-D40A-4E16-9E15-8C016CC8166F) or use open vmtools ```apt-get install open-vm-tools```. Additional reading for differences between VMware tools and open vm tools: [Open-VM-Tools (OVT): The Future Of VMware Tools For Linux](http://blogs.vmware.com/vsphere/2015/09/open-vm-tools-ovt-the-future-of-vmware-tools-for-linux.html) and [VMware Tools vs Open VM Tools](http://superuser.com/questions/270112/open-vm-tools-vs-vmware-tools)
 * **I see ```connection reset by peer (errno=104)``` in the [plugin logs](https://github.com/vmware/docker-volume-vsphere#logging), what is the cause?**
