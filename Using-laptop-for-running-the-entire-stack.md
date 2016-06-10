@@ -119,4 +119,4 @@ systemctl start docker
 systemctl status docker
 ```
 
-* Now install either the master by building it yourself or pick a [release](https://github.com/vmware/docker-volume-vsphere/releases). [README.md](https://github.com/vmware/docker-volume-vsphere/blob/master/README.md) covers the installation and next steps. To build the code you need docker installed on the box where you clone the repo and ```make``` more details at [CONTRIBUTING.md](https://github.com/vmware/docker-volume-vsphere/blob/master/CONTRIBUTING.md)
+* Now install either the master by building it yourself or pick a [release](https://github.com/vmware/docker-volume-vsphere/releases). [README.md](https://github.com/vmware/docker-volume-vsphere/blob/master/README.md) covers the installation and next steps. To build the code you need docker installed on the box where you clone the repo and ```make```, more details at [CONTRIBUTING.md](https://github.com/vmware/docker-volume-vsphere/blob/master/CONTRIBUTING.md)
