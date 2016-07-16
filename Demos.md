@@ -1,2 +1,2 @@
 # Install the Software
-https://asciinema.org/a/4lxt70sdeiad45ubyje23qny8
+https://asciinema.org/a/bh63gwmb937zgmqya997kvve4
