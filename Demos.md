@@ -8,3 +8,7 @@
 
 # Docker Volume Commands
 [![Docker Volume Commands](https://raw.githubusercontent.com/wiki/vmware/docker-volume-vsphere/images/docker-volume-commands.gif)](https://asciinema.org/a/80417?autoplay=1)
+
+# Behind the scene on ESX
+
+[![Behind the scene on ESX](https://raw.githubusercontent.com/wiki/vmware/docker-volume-vsphere/images/behind-the-scene.gif)](https://asciinema.org/a/80424?autoplay=1)
