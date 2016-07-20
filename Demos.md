@@ -5,6 +5,7 @@ List of demos
   * [Install the RPM on VM](#install-the-rpm-on-vm)
   * [Docker Volume Commands](#docker-volume-commands)
   * [Behind the scene on ESX](#behind-the-scene-on-esx)
+  * [Multiple datastores](#multiple-datastores)
 
 # Install the VIB on ESX
 
@@ -20,3 +21,7 @@ List of demos
 # Behind the scene on ESX
 
 [![Behind the scene on ESX](https://raw.githubusercontent.com/wiki/vmware/docker-volume-vsphere/images/behind-the-scene.gif)](https://asciinema.org/a/80424?autoplay=1)
+
+# Multiple datastores
+
+[![Multiple datastores](https://raw.githubusercontent.com/wiki/vmware/docker-volume-vsphere/images/multiple-datastores.gif)](https://asciinema.org/a/80428?autoplay=1)
