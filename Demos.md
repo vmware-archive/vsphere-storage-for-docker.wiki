@@ -1,2 +1,2 @@
 # Install the Software
-https://asciinema.org/a/bh63gwmb937zgmqya997kvve4
+[![demo](https://raw.githubusercontent.com/wiki/vmware/docker-volume-vsphere/images/install-esx.gif)](https://asciinema.org/a/80405?autoplay=1)
