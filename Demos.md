@@ -1,4 +1,4 @@
-Table of Contents
+List of demos
 =================
 
   * [Install the VIB on ESX](#install-the-vib-on-esx)
