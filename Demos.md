@@ -28,5 +28,5 @@ List of demos
 [![Multiple datastores](https://raw.githubusercontent.com/wiki/vmware/docker-volume-vsphere/images/multiple-datastores.gif)](https://asciinema.org/a/80428?autoplay=1)
 
 # ESX Admin Monitoring
-[![ESX Admin Monitoring](https://raw.githubusercontent.com/wiki/vmware/docker-volume-vsphere/images/esx-admin-monitoring.gif)](https://asciinema.org/a/80435?autoplay=1)
+[![ESX Admin Monitoring](https://raw.githubusercontent.com/wiki/vmware/docker-volume-vsphere/images/esx-admin-monitoring.gif)](https://asciinema.org/a/80438?autoplay=1)
 
