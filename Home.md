@@ -4,7 +4,7 @@ We are enabling containerized app running on a VM under ESX to have native acces
 
 Yes. we are scoping to Docker (and docker placement apps like Kubernetes) only - no Rocket and other fun at this phase.
 
-You can find the [documentation here](http://vmware.github.io/docker-volume-vsphere/documentation/).
+You can find the [documentation here](http://vmware.github.io/vsphere-storage-for-docker/documentation/).
 
 ## Contact us
 
