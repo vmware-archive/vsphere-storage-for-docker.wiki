@@ -1,4 +1,4 @@
-# VMware Docker Volume Driver for vSphere
+# vSphere Storage For Docker
 
 We are enabling containerized app running on a VM under ESX to have native access to VMware-provided storage.
 
@@ -11,7 +11,7 @@ You can find the [documentation here](http://vmware.github.io/vsphere-storage-fo
 ### Public
 * [cna-storage@vmware.com](cna-storage <cna-storage@vmware.com>)
 * [Telegram] (https://telegram.me/cnastorage)
-* [Issues] (https://github.com/vmware/docker-volume-vsphere/issues)
+* [Issues] (https://github.com/vmware/vsphere-storage-for-docker/issues)
 
 ### Internal
 * [VMware Internal Slack] (https://vmware.slack.com/archives/docker-volume-vsphere) 
