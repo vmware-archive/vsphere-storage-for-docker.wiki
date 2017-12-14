@@ -9,7 +9,6 @@ You can find the [documentation here](http://vmware.github.io/docker-volume-vsph
 ## Contact us
 
 ### Public
-* [Email: containers@vmware.com](containers@vmware.com)
+* [Email: hatchway@vmware.com](hatchway@vmware.com)
 * [Issues](https://github.com/vmware/docker-volume-vsphere/issues)
 * [VMware Docker Slack](https://vmware.slack.com/messages/docker/) channel
-* [![Join the chat at https://gitter.im/vmware/docker-volume-vsphere](https://badges.gitter.im/vmware/docker-volume-vsphere.svg)](https://gitter.im/vmware/docker-volume-vsphere?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
